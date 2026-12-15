@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+data/
+runs/
+third_party/vlfm/data/*.pt
+third_party/vlfm/data/*.pth
